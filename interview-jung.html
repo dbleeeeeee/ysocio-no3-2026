@@ -23,6 +23,7 @@
 <a class="l" href="index.html#scholarship">긍정장학금</a>
 <a class="l" href="index.html#notice">공지사항</a>
 <a class="l" href="index.html#thanks">감사의 인사</a>
+<a class="l" href="index.html#contact">문의</a>
 </div></nav>
 <div class="progress"></div><header class="art-hero"><div class="wrap">
 <span class="kicker">동문을 만나다 ② · 1980년대 입학 · 만나 뵙고 싶었습니다</span>
@@ -93,7 +94,7 @@ document.querySelectorAll('img[data-ph]').forEach(function(img){
     if(bar){var h=document.documentElement.scrollHeight-innerHeight; bar.style.transform='scaleX('+(h>0?Math.min(1,scrollY/h):0)+')';}
   }
   addEventListener('scroll',onScroll,{passive:true}); onScroll();
-  var sel='.ad-card,.nt-grid>*,.gal-teaser,.roster,.stat,.why-card,.years,.cohort,.voice,.join,.speech,.sec,.sub-right,.pull,.pull-quote,.who,.tags,.lead,.grid-img-l>*,.grid-img-r>*,.greet>*,.soon,.theme,.ev-block>*,.poem,.donor-card,.art-photos,.intro,.closing,.cta,.art-body>.q';
+  var sel='.contact-card,.ad-card,.nt-grid>*,.gal-teaser,.roster,.stat,.why-card,.years,.cohort,.voice,.join,.speech,.sec,.sub-right,.pull,.pull-quote,.who,.tags,.lead,.grid-img-l>*,.grid-img-r>*,.greet>*,.soon,.theme,.ev-block>*,.poem,.donor-card,.art-photos,.intro,.closing,.cta,.art-body>.q';
   var els=document.querySelectorAll(sel);
   if(!('IntersectionObserver' in window)){return;}
   var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});},{rootMargin:'0px 0px -8% 0px',threshold:0.08});
